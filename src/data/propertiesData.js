@@ -1,268 +1,198 @@
-// Kanaksh Group Corporate Portfolio & Ready Spaces Data
-// Brand Slogan: "Ready Spaces. Reliable Support."
-// Core Mission: "Providing Workspaces, Guest Houses & Project Support Solutions"
+// Kanaksh Group Official Corporate Data & Property Offerings
 
 export const corporateBrand = {
   name: "KANAKSH GROUP",
-  tagline: "Ready Spaces. Reliable Support.",
-  headline: "Providing Workspaces, Guest Houses & Project Support Solutions",
-  subheadline: "Kanaksh Group — supporting organizations with the spaces, accommodation and essential facilities required to establish and operate projects efficiently."
+  tagline: "Connecting Properties with Possibilities.",
+  secondaryTagline: "Your Property. Your Purpose. Our Expertise.",
+  headline: "Complete Real Estate & Industrial Property Solutions",
+  keywordStrip: "Sale | Purchase | Lease | Rental | Industrial Land | Warehousing | Infrastructure Projects",
+  address: "F 105, Ashadeep Vedanta, Jagaipura Jaipur – 302017",
+  emails: [
+    { address: "kg@kanakshgroup.com" },
+    { address: "info@kanakshgroup.com" },
+    { address: "sw@kanakshgroup.com" }
+  ]
 };
 
-// 6 Core Pillars from the Official Scope of Work
+export const aboutContent = {
+  heading: "About Kanaksh Group",
+  summary:
+    "Real estate consultancy for sale, purchase, lease, and rental across residential, commercial, industrial, and infrastructure properties.",
+  cards: [
+    {
+      number: "01",
+      title: "Our Vision",
+      text: "Provide dependable property solutions and create long-term value for clients and partners.",
+      cta: "Explore services",
+      href: "#services"
+    },
+    {
+      number: "02",
+      title: "Our Mission",
+      text: "Simplify transactions through market expertise, transparent dealings, and client-focused guidance.",
+      cta: "View properties",
+      href: "#properties"
+    },
+    {
+      number: "03",
+      title: "Our Approach",
+      text: "Bridge property owners, buyers, tenants, and industries from requirement to final closure.",
+      cta: "Contact us",
+      href: "#contact"
+    }
+  ]
+};
+
 export const scopeOfWorkPillars = [
   {
-    id: "office-spaces",
-    title: "Office Space Solutions",
-    category: "Workspaces",
-    description: "Functional, flexible and future-ready workspaces tailored to your business needs.",
-    detailedDescription: "Turnkey managed workspaces, dedicated corporate floors, and custom-built headquarters equipped with enterprise-grade IT infrastructure, meeting suites, and ergonomic setups.",
-    iconName: "Building2",
-    img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80",
-    features: ["Plug & Play Workstations", "Enterprise Gigabit Connectivity", "Boardrooms & Meeting Pods", "Custom Branding & Layouts"],
-    badge: "WORKSPACES"
+    id: "industrial-land",
+    title: "Industrial Land & Plots",
+    shortTitle: "Industrial Land & Plots",
+    badge: "INDUSTRIAL",
+    description:
+      "Land for new industries, manufacturing units, factories, and industrial establishments.",
+    highlight: "Factories & Manufacturing Plots",
+    img: "/images/open-land.jpg"
   },
   {
-    id: "project-support",
-    title: "Project Support Solutions",
-    category: "Operations",
-    description: "From site identification to operational support, we help you move forward with confidence.",
-    detailedDescription: "End-to-end on-ground operational support for industrial, infrastructure, and commercial ventures including site liaison, local permissions, regulatory clearances, and deployment teams.",
-    iconName: "HardHat",
-    img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80",
-    features: ["Site Identification & Vetting", "Liaison & Authority Approvals", "On-Site Infrastructure Setup", "24/7 Operational Troubleshooting"],
-    badge: "SITE SUPPORT"
+    id: "casting-yards",
+    title: "Casting Yards & Infrastructure Projects",
+    shortTitle: "Casting Yards & Infra",
+    badge: "INFRASTRUCTURE",
+    description:
+      "Open spaces for casting yards, civil construction, and project-based infrastructure operations.",
+    highlight: "Casting Yards & Staging Sites",
+    img: "/images/casting-yard.jpg"
+  },
+  {
+    id: "warehouses-storage",
+    title: "Warehouses & Storage Facilities",
+    shortTitle: "Warehouses & Storage",
+    badge: "WAREHOUSING",
+    description:
+      "Properties for warehousing, logistics hubs, distribution centres, and bulk storage.",
+    highlight: "Logistics & Distribution Hubs",
+    img: "/images/warehouse-facility.jpg"
   },
   {
     id: "guest-houses",
     title: "Guest Houses & Accommodation",
-    category: "Corporate Living",
-    description: "Comfortable, secure and well-managed stays for your team and guests.",
-    detailedDescription: "Premium corporate serviced guest houses, executive suites, and long-term project team accommodation with dedicated housekeeping, in-house catering, laundry, and high security.",
-    iconName: "BedDouble",
-    img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80",
-    features: ["Fully Serviced Executive Suites", "In-House Chef & Meal Plans", "Daily Housekeeping & Laundry", "Secure Gated Enclaves"],
-    badge: "ACCOMMODATION"
+    shortTitle: "Guest Houses & Stays",
+    badge: "ACCOMMODATION",
+    description:
+      "Properties for guest houses, workforce housing, corporate stays, and institutions.",
+    highlight: "Corporate & Workforce Living",
+    img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80"
   },
   {
-    id: "commercial-property",
-    title: "Commercial Property & Real Estate",
-    category: "Real Estate",
-    description: "Identifying and acquiring the right properties for your business growth and project needs.",
-    detailedDescription: "Comprehensive advisory, acquisition, leasing, and valuation of grade-A commercial complexes, logistics parks, manufacturing land parcels, and retail assets.",
-    iconName: "Landmark",
-    img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
-    features: ["Commercial Site Acquisition", "Corporate Lease Negotiations", "Legal & Title Due Diligence", "Built-to-Suit Advisory"],
-    badge: "REAL ESTATE"
+    id: "project-camps",
+    title: "Project Camps & Open Land",
+    shortTitle: "Project Camps & Open Land",
+    badge: "OPEN LAND",
+    description:
+      "Land for project camps, temporary site offices, labour camps, and equipment storage.",
+    highlight: "Site Offices & Equipment Yards",
+    img: "/images/project-camp.jpg"
   },
   {
-    id: "facility-management",
-    title: "Facility Management",
-    category: "Management",
-    description: "Efficient, reliable and uninterrupted facility operations for a better work environment.",
-    detailedDescription: "Complete operations & maintenance services encompassing MEP maintenance, HVAC upkeep, housekeeping, waste management, access control, and vendor lifecycle management.",
-    iconName: "Settings",
-    img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=80",
-    features: ["Preventive MEP Maintenance", "Housekeeping & Sanitization", "24/7 Security & Surveillance", "Energy Optimization"],
-    badge: "OPERATIONS"
-  },
-  {
-    id: "relocation-support",
-    title: "Corporate Relocation Support",
-    category: "Relocation",
-    description: "Seamless relocation solutions for your people and operations.",
-    detailedDescription: "Smooth corporate transit services managing executive moves, family housing transitions, office asset logistics, school search support, and local orientation.",
-    iconName: "Handshake",
-    img: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=80",
-    features: ["Employee Housing Transition", "Office Asset Move Management", "Settling-In Concierge", "Transit Coordination"],
-    badge: "RELOCATION"
+    id: "commercial-investment",
+    title: "Commercial & Investment Properties",
+    shortTitle: "Commercial & Investment",
+    badge: "COMMERCIAL",
+    description:
+      "Buying, selling, leasing, and renting commercial spaces and investment properties.",
+    highlight: "Commercial & Asset Advisory",
+    img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
   }
 ];
 
-// Featured Corporate Property & Accommodation Flagship
-export const featuredCorporateSpace = {
-  id: "kanaksh-prime-suite",
-  name: "Kanaksh Prime Executive Guest House & Campus",
-  category: "Corporate Guest House & Accommodation",
-  location: "Sector 62 Business District, NCR",
-  price: "₹85,000",
-  priceUnit: "/suite / month",
-  minTerm: "Long-term and project contracts available",
-  rating: 4.98,
-  reviewsCount: 142,
-  specs: {
-    capacity: "45 Executive Suites",
-    occupancy: "Single & Twin Sharing",
-    dining: "In-House Gourmet Cafeteria",
-    area: "35,000 sq.ft Campus",
-    security: "24/7 Armed Guard & Biometric Access"
-  },
-  description: "An enterprise-grade executive living campus tailored for senior executives, visiting consultants, and key project personnel. Fully serviced with daily housekeeping, chef-crafted meals, high-speed fiber lines, and dedicated transport coordination.",
-  amenities: [
-    "High-Speed Enterprise WiFi",
-    "Chef-Prepared Meals",
-    "Daily Housekeeping & Laundry",
-    "24/7 Security & CCTV",
-    "Executive Boardrooms",
-    "Chauffeur Transit Standby"
-  ],
-  steward: {
-    name: "Kanaksh Facility Operations",
-    role: "Dedicated Corporate Account Team",
-    avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=120&q=80",
-    badge: "ISO 9001:2015 Certified"
-  },
-  mainImg: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
-  subImages: [
-    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80"
-  ]
-};
-
-// Ready Spaces & Commercial Properties Catalog
-export const corporatePropertiesList = [
+export const whyChooseUsPoints = [
   {
-    id: "prop-1",
-    name: "CyberEdge Managed Corporate Workspace",
-    category: "Office Space Solutions",
-    location: "Tech Hub Zone, Gurugram",
-    tagline: "Turnkey enterprise floor with 120 dedicated workstations, 4 acoustic cabins, and private cafeteria.",
-    price: "₹1,200",
-    priceUnit: "/ sq.ft / yr",
-    specs: "120 Workstations • 12,000 sq.ft",
-    badge: "READY TO OCCUPY",
-    img: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80",
-    rating: 4.95,
-    dealType: "Lease"
+    number: "01",
+    title: "Full-Spectrum Consultancy",
+    text: "Residential, commercial, industrial, and infrastructure."
   },
   {
-    id: "prop-2",
-    name: "Kanaksh Skyline Executive Suites",
-    category: "Guest Houses & Accommodation",
-    location: "Aerocity Gateway, New Delhi",
-    tagline: "Ultra-comfortable serviced corporate accommodation with round-the-clock concierge, dining, and transit.",
-    price: "₹75,000",
-    priceUnit: "/ suite / mo",
-    specs: "30 Luxury Suites • Central Dining",
-    badge: "SUPERHOST CORPORATE",
-    img: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80",
-    rating: 4.99,
-    dealType: "Serviced"
+    number: "02",
+    title: "Industrial & Infra Focus",
+    text: "Factories, casting yards, warehouses, and camps."
   },
   {
-    id: "prop-3",
-    name: "Apex Logistics & Commercial Hub",
-    category: "Commercial Property & Real Estate",
-    location: "Industrial Corridor, Greater Noida",
-    tagline: "Grade-A logistics and warehousing complex with dock levelers, 12m clear height, and secure trailer staging.",
-    price: "₹45,000",
-    priceUnit: "/ bay / mo",
-    specs: "85,000 sq.ft • 24/7 Power",
-    badge: "INDUSTRIAL GRADE",
-    img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
-    rating: 4.91,
-    dealType: "Commercial Lease"
+    number: "03",
+    title: "Sale, Lease & Rent",
+    text: "Flexible deals tailored to your timeline."
   },
   {
-    id: "prop-4",
-    name: "Project Basecamp Staff Residency",
-    category: "Guest Houses & Accommodation",
-    location: "Project Site Cluster, Gujarat",
-    tagline: "Well-managed team accommodation for engineers and specialists with robust hygiene, dining, and recreation.",
-    price: "₹38,000",
-    priceUnit: "/ room / mo",
-    specs: "80 Staff Units • Full Boarding",
-    badge: "PROJECT READY",
-    img: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80",
-    rating: 4.88,
-    dealType: "Turnkey Support"
+    number: "04",
+    title: "Dedicated Coordination",
+    text: "End-to-end negotiation and transaction support."
   },
   {
-    id: "prop-5",
-    name: "The Apex Tower Executive Floor",
-    category: "Office Space Solutions",
-    location: "Central Business District, Mumbai",
-    tagline: "Prestigious boardroom floor overlooking the bay with custom acoustic treatment and biometric perimeter.",
-    price: "₹2,400",
-    priceUnit: "/ sq.ft / yr",
-    specs: "8,500 sq.ft • Private Elevator",
-    badge: "PREMIUM GRADE",
-    img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
-    rating: 4.97,
-    dealType: "Enterprise Lease"
-  },
-  {
-    id: "prop-6",
-    name: "Transit Relocation Furnished Apartments",
-    category: "Corporate Relocation Support",
-    location: "Whitefield Tech Park, Bengaluru",
-    tagline: "Fully furnished 2 & 3 BHK serviced apartments for relocated executives and families with school liaison support.",
-    price: "₹95,000",
-    priceUnit: "/ apt / mo",
-    specs: "2 & 3 BHK • Family Serviced",
-    badge: "RELOCATION READY",
-    img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    rating: 4.96,
-    dealType: "Corporate Living"
+    number: "05",
+    title: "Transparent Dealings",
+    text: "Reliable guidance built for long-term trust."
   }
 ];
 
-// Fallback legacy exports for backward compatibility with other components
-export const heroGallery = scopeOfWorkPillars.map((p, idx) => ({
-  id: idx + 1,
-  title: p.title,
-  location: p.category,
-  img: p.img
-}));
+export const availableCategoriesSummary = [
+  { id: "Open Land", title: "Open Land" },
+  { id: "Flats", title: "Flats" },
+  { id: "Warehouses", title: "Warehouses" }
+];
 
-export const featuredVillaDetails = {
-  ...featuredCorporateSpace,
-  price: 85000,
-  priceUnit: "/month",
-  specs: {
-    beds: 4,
-    baths: 4,
-    guests: 8,
-    sqm: "3,200 sq.ft"
-  }
-};
-
-export const propertyCards = corporatePropertiesList.map(p => ({
-  ...p,
-  tagline: p.tagline,
-  price: `${p.price} ${p.priceUnit}`,
-  beds: 3,
-  baths: 2,
-  sqm: p.specs,
-  isDark: false,
-  buttonText: "VIEW DETAILS"
-}));
-
-export const clientReviews = [
+export const propertyListings = [
   {
-    id: 1,
-    quote: "Kanaksh Group set up our 150-seat regional office and executive guest house in record time. Uninterrupted operations from day one.",
-    author: "Rajeshwar Sen",
-    role: "VP Operations, InfraTech Global",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-    dark: true
+    id: "open-land-industrial",
+    name: "Industrial Land & Plots",
+    category: "Open Land",
+    transactionTypes: ["Sale", "Lease"],
+    dealLabel: "Sale & Lease",
+    subtitle: "Factories & manufacturing units",
+    img: "/images/open-land.jpg"
   },
   {
-    id: 2,
-    quote: "Their guest house management and corporate relocation support gave our traveling engineers a true home away from home. Highly reliable support.",
-    author: "Deepika Mehta",
-    role: "Head of HR, Energy Projects Ltd",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-    dark: false
+    id: "open-land-casting-camps",
+    name: "Casting Yards & Project Camps",
+    category: "Open Land",
+    transactionTypes: ["Rent", "Lease"],
+    dealLabel: "Rent & Lease",
+    subtitle: "Site offices & equipment storage",
+    img: "/images/casting-yard.jpg"
   },
   {
-    id: 3,
-    quote: "From commercial site acquisition to daily facility management, Kanaksh Group has been our single-point trusted partner across multiple states.",
-    author: "Arun K. Singhania",
-    role: "Director of Real Estate, Zenith Corp",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
-    dark: false
+    id: "flats-residential-sale",
+    name: "Residential & Investment Flats",
+    category: "Flats",
+    transactionTypes: ["Sale", "Rent"],
+    dealLabel: "Sale & Rent",
+    subtitle: "Homes & long-term investments",
+    img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id: "flats-corporate-stay",
+    name: "Corporate & Staff Flats",
+    category: "Flats",
+    transactionTypes: ["Rent", "Lease"],
+    dealLabel: "Rent & Lease",
+    subtitle: "Guest houses & workforce stays",
+    img: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id: "warehouses-logistics-rent",
+    name: "Warehouses & Logistics Hubs",
+    category: "Warehouses",
+    transactionTypes: ["Rent", "Lease", "Sale"],
+    dealLabel: "Sale & Rent",
+    subtitle: "Distribution centres & bays",
+    img: "/images/warehouse-facility.jpg"
+  },
+  {
+    id: "warehouses-storage-facilities",
+    name: "Storage & Godown Facilities",
+    category: "Warehouses",
+    transactionTypes: ["Rent", "Sale"],
+    dealLabel: "Sale & Rent",
+    subtitle: "Inventory & industrial storage",
+    img: "/images/warehouse-interior.jpg"
   }
 ];
